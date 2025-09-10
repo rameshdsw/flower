@@ -52,6 +52,7 @@ flower/api/control.py
 flower/api/tasks.py
 flower/api/workers.py
 flower/static/favicon.ico
+flower/static/flower.svg
 flower/static/swagger.json
 flower/static/css/bootstrap.min.css
 flower/static/css/bootstrap.min.css.map

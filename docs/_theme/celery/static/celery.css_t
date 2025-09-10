@@ -355,7 +355,7 @@ ul {
 }
 
 pre {
-    background: #F0FFEB;
+    background: #ffeded;
     padding: 7px 10px;
     margin: 15px 0;
     border: 1px solid #C7ECB8;
@@ -366,13 +366,13 @@ pre {
 }
 
 tt {
-    background: #F0FFEB;
+    background: #ffeded;
     color: #222;
     /* padding: 1px 2px; */
 }
 
 tt.xref, a tt {
-    background: #F0FFEB;
+    background: #ffeded;
     border-bottom: 1px solid white;
 }
 
