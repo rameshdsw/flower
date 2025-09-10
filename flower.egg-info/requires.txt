@@ -1,0 +1,5 @@
+celery>=5.0.5
+humanize
+prometheus_client>=0.8.0
+pytz
+tornado<7.0.0,>=5.0.0
